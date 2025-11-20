@@ -1,0 +1,33 @@
+{
+  "model": {
+    "name": "llama2",
+    "type": "ollama",
+    "max_length": 256,
+    "temperature": 0.7
+  },
+  "pdf_sources": [
+    "https://www.bct.gov.tn/bct/siteprod/documents/",
+    "https://www.bct.gov.tn/bct/siteprod/page.jsp?id=226",
+    "https://www.ctaf.gov.tn/fr/publications",
+    "https://www.apbt.org.tn/reglementation",
+    "https://www.finances.gov.tn/fr/les-actualites",
+    "https://www.fatf-gafi.org/fr/home.html",
+    "https://www.ctaf.gov.tn/",
+    "https://www.finances.gov.tn/fr/loi_finance",
+    "https://www.finances.gov.tn/fr",
+    "https://www.arp.tn/",
+    "https://www.fatf-gafi.org/en/home.html",
+    "https://www.bis.org/bcbs/publications.htm",
+    "https://www.worldbank.org/en/country/tunisia",
+    "https://www.eeas.europa.eu/_en"
+  ],
+  "search": {
+    "confidence_threshold": 0.6,
+    "top_k": 5
+  },
+  "paths": {
+    "pdfs": "data/pdfs",
+    "texts": "data/texts",
+    "chroma_db": "data/chroma_db"
+  }
+}

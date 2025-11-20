@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama-server
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+    pull_policy: always
+    restart: unless-stopped
+
+  banking-assistant:
+    build: .
+    container_name: tunisian-banking-ai
+    depends_on:
+      - ollama
+    volumes:
+      - ./data:/app/data
+      - ./.env:/app/.env
+    environment:
+      - PYTHONUNBUFFERED=1
+      - OLLAMA_HOST=http://ollama:11434
+    stdin_open: true
+    tty: true
+    command: python main.py
+
+volumes:
+  ollama-data:

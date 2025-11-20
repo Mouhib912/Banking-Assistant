@@ -1,0 +1,15 @@
+data/pdfs/*.pdf
+data/texts/*.txt
+data/index/*
+models/*
+.env
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
